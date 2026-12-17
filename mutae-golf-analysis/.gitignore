@@ -1,0 +1,23 @@
+# Local business data and generated outputs
+/data/
+/outputs/
+/private/
+/.local/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.txt
+*.parquet
+*.pickle
+*.pkl
+*.sqlite
+*.sqlite3
+*.db
+# Python and credentials
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
